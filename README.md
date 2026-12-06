@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,281 · **Forks**: 2,521 · **Open issues**: 3,797 · **Contributors**: 678
+- **Stars**: 8,283 · **Forks**: 2,520 · **Open issues**: 3,797 · **Contributors**: 678
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8386 · **Open PRs**: 65 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
+- **Releases**: 4 · **Merged PRs**: 8386 · **Open PRs**: 66 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 56 | 24 | 1 | 2 | 112 |
-| last60d | 2026-10-06 | 0 | 96 | 26 | 1 | 3 | 162 |
-| 90d | 2026-09-06 | 0 | 129 | 33 | 2 | 4 | 201 |
-| last180d | 2026-06-08 | 0 | 266 | 61 | 3 | 12 | 354 |
-| 360d | 2025-12-10 | 0 | 621 | 64 | 7 | 15 | 845 |
-| last720d | 2024-12-15 | 0 | 986 | 65 | 22 | 37 | 1272 |
+| 30d | 2026-11-06 | 0 | 54 | 25 | 1 | 2 | 97 |
+| last60d | 2026-10-07 | 0 | 94 | 27 | 1 | 3 | 150 |
+| 90d | 2026-09-07 | 0 | 129 | 34 | 2 | 4 | 196 |
+| last180d | 2026-06-09 | 0 | 265 | 62 | 3 | 12 | 350 |
+| 360d | 2025-12-11 | 0 | 617 | 65 | 7 | 15 | 832 |
+| last720d | 2024-12-16 | 0 | 985 | 66 | 21 | 37 | 1272 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:21:38Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:20:44Z._
