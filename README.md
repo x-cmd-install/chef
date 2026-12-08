@@ -26,13 +26,13 @@ Total: **191,174** lines of code across **1886** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **2.9 / 10**
+Overall score: **3.1 / 10**
 
 Lowest-scoring checks:
 
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,283 · **Forks**: 2,520 · **Open issues**: 3,797 · **Contributors**: 678
+- **Stars**: 8,284 · **Forks**: 2,520 · **Open issues**: 3,797 · **Contributors**: 678
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8386 · **Open PRs**: 66 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
+- **Releases**: 4 · **Merged PRs**: 8386 · **Open PRs**: 68 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 54 | 25 | 1 | 2 | 97 |
-| last60d | 2026-10-07 | 0 | 94 | 27 | 1 | 3 | 150 |
-| 90d | 2026-09-07 | 0 | 129 | 34 | 2 | 4 | 196 |
-| last180d | 2026-06-09 | 0 | 265 | 62 | 3 | 12 | 350 |
-| 360d | 2025-12-11 | 0 | 617 | 65 | 7 | 15 | 832 |
-| last720d | 2024-12-16 | 0 | 985 | 66 | 21 | 37 | 1272 |
+| 30d | 2026-11-08 | 0 | 54 | 26 | 0 | 1 | 97 |
+| last60d | 2026-10-09 | 0 | 92 | 29 | 1 | 3 | 150 |
+| 90d | 2026-09-09 | 0 | 129 | 36 | 2 | 4 | 196 |
+| last180d | 2026-06-11 | 0 | 261 | 63 | 3 | 11 | 350 |
+| 360d | 2025-12-13 | 0 | 615 | 67 | 7 | 15 | 832 |
+| last720d | 2024-12-18 | 0 | 984 | 68 | 21 | 37 | 1268 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:20:44Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:43Z._
