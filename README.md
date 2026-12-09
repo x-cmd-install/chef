@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8386 · **Open PRs**: 68 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
+- **Releases**: 4 · **Merged PRs**: 8387 · **Open PRs**: 68 · **Closed issues**: 3476 · **Open issues**: 321 · **Commits**: 34566
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 54 | 26 | 0 | 1 | 97 |
-| last60d | 2026-10-09 | 0 | 92 | 29 | 1 | 3 | 150 |
-| 90d | 2026-09-09 | 0 | 129 | 36 | 2 | 4 | 196 |
-| last180d | 2026-06-11 | 0 | 261 | 63 | 3 | 11 | 350 |
-| 360d | 2025-12-13 | 0 | 615 | 67 | 7 | 15 | 832 |
-| last720d | 2024-12-18 | 0 | 984 | 68 | 21 | 37 | 1268 |
+| 30d | 2026-11-09 | 0 | 52 | 26 | 0 | 1 | 97 |
+| last60d | 2026-10-10 | 0 | 93 | 29 | 1 | 3 | 150 |
+| 90d | 2026-09-10 | 0 | 127 | 36 | 2 | 3 | 196 |
+| last180d | 2026-06-12 | 0 | 261 | 63 | 3 | 11 | 350 |
+| 360d | 2025-12-14 | 0 | 616 | 67 | 7 | 15 | 832 |
+| last720d | 2024-12-19 | 0 | 983 | 68 | 21 | 37 | 1268 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:43Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:55:13Z._
