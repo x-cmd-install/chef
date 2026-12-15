@@ -14,11 +14,11 @@ x install chef
 
 ## Code insight
 
-Total: **191,174** lines of code across **1886** files in the top 5 languages.
+Total: **191,181** lines of code across **1886** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 185,947 | 46,231 | 39,078 | 1808 |
+| Ruby | 185,948 | 46,233 | 39,078 | 1808 |
 | RubyHtml | 1,099 | 0 | 83 | 36 |
 | Sh | 863 | 173 | 187 | 14 |
 | Xml | 694 | 0 | 0 | 7 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.8.23` (2020-02-20)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8389 · **Open PRs**: 78 · **Closed issues**: 3476 · **Open issues**: 324 · **Commits**: 34567
+- **Releases**: 4 · **Merged PRs**: 8392 · **Open PRs**: 83 · **Closed issues**: 3476 · **Open issues**: 324 · **Commits**: 34569
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 43 | 36 | 0 | 3 | 52 |
-| last60d | 2026-10-15 | 0 | 84 | 39 | 1 | 6 | 143 |
-| 90d | 2026-09-15 | 0 | 124 | 44 | 1 | 6 | 179 |
-| last180d | 2026-06-17 | 0 | 255 | 73 | 3 | 13 | 331 |
-| 360d | 2025-12-19 | 0 | 608 | 77 | 7 | 18 | 821 |
-| last720d | 2024-12-24 | 0 | 983 | 78 | 21 | 40 | 1269 |
+| 30d | 2026-11-15 | 0 | 45 | 41 | 0 | 3 | 54 |
+| last60d | 2026-10-16 | 0 | 86 | 44 | 1 | 6 | 145 |
+| 90d | 2026-09-16 | 0 | 123 | 47 | 1 | 6 | 181 |
+| last180d | 2026-06-18 | 0 | 248 | 78 | 3 | 13 | 333 |
+| 360d | 2025-12-20 | 0 | 611 | 82 | 7 | 18 | 823 |
+| last720d | 2024-12-25 | 0 | 986 | 83 | 21 | 40 | 1269 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:54:25Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:15:49Z._
