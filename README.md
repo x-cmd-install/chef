@@ -14,7 +14,7 @@ x install chef
 
 ## Code insight
 
-Total: **191,181** lines of code across **1886** files in the top 5 languages.
+Total: **191,184** lines of code across **1886** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.8.23` (2020-02-20)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8392 · **Open PRs**: 83 · **Closed issues**: 3476 · **Open issues**: 324 · **Commits**: 34569
+- **Releases**: 4 · **Merged PRs**: 8395 · **Open PRs**: 81 · **Closed issues**: 3476 · **Open issues**: 324 · **Commits**: 34572
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 45 | 41 | 0 | 3 | 54 |
-| last60d | 2026-10-16 | 0 | 86 | 44 | 1 | 6 | 145 |
-| 90d | 2026-09-16 | 0 | 123 | 47 | 1 | 6 | 181 |
-| last180d | 2026-06-18 | 0 | 248 | 78 | 3 | 13 | 333 |
-| 360d | 2025-12-20 | 0 | 611 | 82 | 7 | 18 | 823 |
-| last720d | 2024-12-25 | 0 | 986 | 83 | 21 | 40 | 1269 |
+| 30d | 2026-11-16 | 0 | 41 | 39 | 0 | 3 | 57 |
+| last60d | 2026-10-17 | 0 | 89 | 42 | 1 | 6 | 148 |
+| 90d | 2026-09-17 | 0 | 124 | 45 | 1 | 6 | 184 |
+| last180d | 2026-06-19 | 0 | 250 | 76 | 3 | 13 | 336 |
+| 360d | 2025-12-21 | 0 | 614 | 80 | 7 | 18 | 826 |
+| last720d | 2024-12-26 | 0 | 988 | 81 | 21 | 40 | 1272 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:15:49Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:39:07Z._
