@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 35 | 36 | 0 | 4 | 59 |
-| last60d | 2026-10-20 | 0 | 92 | 42 | 1 | 6 | 150 |
-| 90d | 2026-09-20 | 0 | 131 | 45 | 1 | 7 | 186 |
-| last180d | 2026-06-22 | 0 | 253 | 76 | 3 | 14 | 338 |
-| 360d | 2025-12-24 | 0 | 619 | 80 | 7 | 19 | 828 |
-| last720d | 2024-12-29 | 0 | 995 | 81 | 21 | 41 | 1273 |
+| 30d | 2026-11-20 | 0 | 34 | 34 | 0 | 4 | 31 |
+| last60d | 2026-10-21 | 0 | 91 | 42 | 1 | 6 | 145 |
+| 90d | 2026-09-21 | 0 | 129 | 45 | 1 | 7 | 176 |
+| last180d | 2026-06-23 | 0 | 252 | 76 | 3 | 14 | 325 |
+| 360d | 2025-12-25 | 0 | 619 | 80 | 7 | 19 | 828 |
+| last720d | 2024-12-30 | 0 | 995 | 81 | 21 | 41 | 1273 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:32:29Z._
