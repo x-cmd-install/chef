@@ -14,11 +14,11 @@ x install chef
 
 ## Code insight
 
-Total: **191,197** lines of code across **1886** files in the top 5 languages.
+Total: **191,267** lines of code across **1886** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 185,948 | 46,233 | 39,078 | 1808 |
+| Ruby | 186,018 | 46,235 | 39,088 | 1808 |
 | RubyHtml | 1,099 | 0 | 83 | 36 |
 | Sh | 876 | 183 | 189 | 14 |
 | Xml | 694 | 0 | 0 | 7 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.8.23` (2020-02-20)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 8,289 · **Forks**: 2,517 · **Open issues**: 3,802 · **Contributors**: 678
+- **Stars**: 8,290 · **Forks**: 2,517 · **Open issues**: 3,802 · **Contributors**: 678
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 8410 · **Open PRs**: 84 · **Closed issues**: 3476 · **Open issues**: 326 · **Commits**: 34582
+- **Releases**: 4 · **Merged PRs**: 8412 · **Open PRs**: 83 · **Closed issues**: 3476 · **Open issues**: 326 · **Commits**: 34584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 33 | 25 | 0 | 5 | 30 |
-| last60d | 2026-10-29 | 0 | 93 | 45 | 1 | 7 | 136 |
-| 90d | 2026-09-29 | 0 | 126 | 46 | 1 | 8 | 181 |
-| last180d | 2026-07-01 | 0 | 244 | 77 | 2 | 15 | 321 |
-| 360d | 2026-01-02 | 0 | 627 | 83 | 7 | 20 | 829 |
-| last720d | 2025-01-07 | 0 | 995 | 84 | 21 | 42 | 1278 |
+| 30d | 2026-11-29 | 0 | 35 | 25 | 0 | 5 | 32 |
+| last60d | 2026-10-30 | 0 | 94 | 44 | 1 | 7 | 138 |
+| 90d | 2026-09-30 | 0 | 127 | 45 | 1 | 8 | 183 |
+| last180d | 2026-07-02 | 0 | 245 | 76 | 2 | 15 | 323 |
+| 360d | 2026-01-03 | 0 | 629 | 82 | 7 | 20 | 831 |
+| last720d | 2025-01-08 | 0 | 996 | 83 | 21 | 42 | 1268 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:16:10Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:08Z._
