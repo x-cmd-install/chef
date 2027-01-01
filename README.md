@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,291 · **Forks**: 2,519 · **Open issues**: 3,802 · **Contributors**: 678
+- **Stars**: 8,293 · **Forks**: 2,519 · **Open issues**: 3,802 · **Contributors**: 678
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 30 | 28 | 0 | 5 | 32 |
-| last60d | 2026-11-01 | 0 | 94 | 48 | 1 | 7 | 138 |
-| 90d | 2026-10-02 | 0 | 126 | 49 | 1 | 8 | 183 |
-| last180d | 2026-07-04 | 0 | 241 | 80 | 2 | 15 | 323 |
-| 360d | 2026-01-05 | 0 | 629 | 86 | 7 | 20 | 831 |
-| last720d | 2025-01-10 | 0 | 992 | 87 | 21 | 42 | 1262 |
+| 30d | 2026-12-02 | 0 | 30 | 28 | 0 | 5 | 32 |
+| last60d | 2026-11-02 | 0 | 91 | 47 | 1 | 7 | 138 |
+| 90d | 2026-10-03 | 0 | 126 | 49 | 1 | 8 | 183 |
+| last180d | 2026-07-05 | 0 | 241 | 80 | 2 | 15 | 323 |
+| 360d | 2026-01-06 | 0 | 625 | 86 | 7 | 20 | 831 |
+| last720d | 2025-01-11 | 0 | 992 | 87 | 21 | 42 | 1260 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chef lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:07:48Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:43Z._
