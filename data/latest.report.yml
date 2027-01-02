@@ -7,7 +7,7 @@ about:
   latestVersion: "v15.8.23"
   latestRelease: "v15.8.23"
   latestPrerelease: "15.1.36"
-  collectedAt: 2027-01-01T07:33:12Z
+  collectedAt: 2027-01-02T07:03:45Z
 timeline:
   created: 2009-01-15
   lastCommit: 2026-12-28
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2020-02-20
   lastPrerelease: 2019-07-01
 popularity:
-  star: 8293
+  star: 8294
   watcher: 346
   fork: 2519
   release: 4
@@ -36,23 +36,23 @@ language:
 totalBytes: 10296233
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 30
-    openPR: 28
+    mergedPR: 28
+    openPR: 27
     closedIssue: 0
     openIssue: 5
     commit: 32
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 91
+    mergedPR: 89
     openPR: 47
     closedIssue: 1
     openIssue: 7
     commit: 138
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 126
     openPR: 49
@@ -60,23 +60,23 @@ recent:
     openIssue: 8
     commit: 183
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 241
+    mergedPR: 240
     openPR: 80
     closedIssue: 2
     openIssue: 15
     commit: 323
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 625
+    mergedPR: 623
     openPR: 86
     closedIssue: 7
     openIssue: 20
     commit: 831
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 992
     openPR: 87
@@ -92,7 +92,7 @@ total:
   commit: 34584
 ---
 path: /home/runner/.x-repo/github.com/chef/chef
-collectedAt: 2027-01-01T07:33:39Z
+collectedAt: 2027-01-02T07:04:18Z
 loc:
   Ruby:
     code: 186018
